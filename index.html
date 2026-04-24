@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EventBook - Your Ticket Booking Platform</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header Section with Navigation -->
+    <header>
+      <div class="header-container">
+        <div class="logo">
+          <h1>EventBook</h1>
+        </div>
+        <!-- Navigation Bar -->
+        <nav class="navbar">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#booking">Booking</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Introduction Section -->
+      <section id="introduction" class="intro-section">
+        <div class="intro-content">
+          <h2>Welcome to EventBook</h2>
+          <p>
+            Your one-stop destination for booking tickets to the most exciting
+            movies, sports events, and entertainment shows. Browse through
+            thousands of events, select your preferred seats, and secure your
+            tickets in just a few clicks.
+          </p>
+          <p>
+            Discover unforgettable experiences and book your next adventure with
+            us!
+          </p>
+        </div>
+      </section>
+
+      <!-- Event Listing Section -->
+      <section id="events" class="event-listing">
+        <div class="event-container">
+          <h2>Featured Events</h2>
+          <p class="section-subtitle">Browse and book your favorite events</p>
+          <!-- Event cards with enhanced UI components -->
+          <div class="events-grid">
+            <!-- Event Card 1: Movie -->
+            <div class="event-card movie-event">
+              <div class="event-image">🎬</div>
+              <div class="event-category">Movie</div>
+              <div class="event-details">
+                <h3 class="event-name">The Lost Horizon</h3>
+                <div class="event-info">
+                  <p class="event-date">📅 May 15, 2024</p>
+                  <p class="event-time">🕐 7:30 PM - 10:00 PM</p>
+                  <p class="event-venue">📍 Downtown Theater, City Center</p>
+                </div>
+                <div class="event-footer">
+                  <span class="ticket-price">$15.99</span>
+                  <button class="book-btn">Book Ticket</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Card 2: Concert -->
+            <div class="event-card concert-event">
+              <div class="event-image">🎵</div>
+              <div class="event-category">Concert</div>
+              <div class="event-details">
+                <h3 class="event-name">Summer Music Festival</h3>
+                <div class="event-info">
+                  <p class="event-date">📅 May 20, 2024</p>
+                  <p class="event-time">🕐 6:00 PM - 11:00 PM</p>
+                  <p class="event-venue">
+                    📍 Grand Music Hall, Entertainment District
+                  </p>
+                </div>
+                <div class="event-footer">
+                  <span class="ticket-price">$45.00</span>
+                  <button class="book-btn">Book Ticket</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Card 3: Sports -->
+            <div class="event-card sports-event">
+              <div class="event-image">⚽</div>
+              <div class="event-category">Sports</div>
+              <div class="event-details">
+                <h3 class="event-name">Championship Finals</h3>
+                <div class="event-info">
+                  <p class="event-date">📅 May 25, 2024</p>
+                  <p class="event-time">🕐 5:00 PM - 8:00 PM</p>
+                  <p class="event-venue">📍 City Sports Arena, Main Street</p>
+                </div>
+                <div class="event-footer">
+                  <span class="ticket-price">$35.50</span>
+                  <button class="book-btn">Book Ticket</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Card 4: Theater -->
+            <div class="event-card theater-event">
+              <div class="event-image">🎭</div>
+              <div class="event-category">Theater</div>
+              <div class="event-details">
+                <h3 class="event-name">Shakespeare's Hamlet</h3>
+                <div class="event-info">
+                  <p class="event-date">📅 June 1, 2024</p>
+                  <p class="event-time">🕐 8:00 PM - 10:30 PM</p>
+                  <p class="event-venue">📍 Royal Theater, Arts Plaza</p>
+                </div>
+                <div class="event-footer">
+                  <span class="ticket-price">$28.00</span>
+                  <button class="book-btn">Book Ticket</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Card 5: Movie -->
+            <div class="event-card movie-event">
+              <div class="event-image">🎬</div>
+              <div class="event-category">Movie</div>
+              <div class="event-details">
+                <h3 class="event-name">Adventure Quest 3D</h3>
+                <div class="event-info">
+                  <p class="event-date">📅 June 5, 2024</p>
+                  <p class="event-time">🕐 9:00 PM - 11:15 PM</p>
+                  <p class="event-venue">📍 Cineplex Mall, Downtown</p>
+                </div>
+                <div class="event-footer">
+                  <span class="ticket-price">$18.99</span>
+                  <button class="book-btn">Book Ticket</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Card 6: Concert -->
+            <div class="event-card concert-event">
+              <div class="event-image">🎸</div>
+              <div class="event-category">Concert</div>
+              <div class="event-details">
+                <h3 class="event-name">Rock Legends Tour</h3>
+                <div class="event-info">
+                  <p class="event-date">📅 June 10, 2024</p>
+                  <p class="event-time">🕐 7:00 PM - 10:00 PM</p>
+                  <p class="event-venue">📍 Stadium Arena, North Park</p>
+                </div>
+                <div class="event-footer">
+                  <span class="ticket-price">$65.00</span>
+                  <button class="book-btn">Book Ticket</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Card 7: Sports -->
+            <div class="event-card sports-event">
+              <div class="event-image">🏀</div>
+              <div class="event-category">Sports</div>
+              <div class="event-details">
+                <h3 class="event-name">Basketball Tournament</h3>
+                <div class="event-info">
+                  <p class="event-date">📅 June 15, 2024</p>
+                  <p class="event-time">🕐 6:00 PM - 9:00 PM</p>
+                  <p class="event-venue">📍 Indoor Sports Complex, East End</p>
+                </div>
+                <div class="event-footer">
+                  <span class="ticket-price">$32.00</span>
+                  <button class="book-btn">Book Ticket</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Event Card 8: Theater -->
+            <div class="event-card theater-event">
+              <div class="event-image">🎪</div>
+              <div class="event-category">Theater</div>
+              <div class="event-details">
+                <h3 class="event-name">Cirque Dreams Show</h3>
+                <div class="event-info">
+                  <p class="event-date">📅 June 20, 2024</p>
+                  <p class="event-time">🕐 7:30 PM - 9:00 PM</p>
+                  <p class="event-venue">📍 Grand Circus Tent, Central Park</p>
+                </div>
+                <div class="event-footer">
+                  <span class="ticket-price">$42.00</span>
+                  <button class="book-btn">Book Ticket</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Booking Section -->
+      <section id="booking" class="booking-section">
+        <div class="booking-container">
+          <h2>Book Your Tickets</h2>
+          <p class="booking-subtitle">
+            Fill in the form below to complete your booking
+          </p>
+
+          <form id="bookingForm" class="booking-form">
+            <!-- Full Name Field -->
+            <div class="form-group">
+              <label for="userName">Full Name *</label>
+              <input
+                type="text"
+                id="userName"
+                name="userName"
+                placeholder="Enter your full name"
+                required
+              />
+              <span class="error-message" id="userNameError"></span>
+            </div>
+
+            <!-- Email Field -->
+            <div class="form-group">
+              <label for="userEmail">Email Address *</label>
+              <input
+                type="email"
+                id="userEmail"
+                name="userEmail"
+                placeholder="Enter your email address"
+                required
+              />
+              <span class="error-message" id="userEmailError"></span>
+            </div>
+
+            <!-- Event Selection -->
+            <div class="form-group">
+              <label for="eventSelect">Select Event *</label>
+              <select id="eventSelect" name="eventSelect" required>
+                <option value="">-- Choose an Event --</option>
+                <option value="The Lost Horizon">
+                  🎬 The Lost Horizon - $15.99
+                </option>
+                <option value="Summer Music Festival">
+                  🎵 Summer Music Festival - $45.00
+                </option>
+                <option value="Championship Finals">
+                  ⚽ Championship Finals - $35.50
+                </option>
+                <option value="Shakespeare's Hamlet">
+                  🎭 Shakespeare's Hamlet - $28.00
+                </option>
+                <option value="Adventure Quest 3D">
+                  🎬 Adventure Quest 3D - $18.99
+                </option>
+                <option value="Rock Legends Tour">
+                  🎸 Rock Legends Tour - $65.00
+                </option>
+                <option value="Basketball Tournament">
+                  🏀 Basketball Tournament - $32.00
+                </option>
+                <option value="Cirque Dreams Show">
+                  🎪 Cirque Dreams Show - $42.00
+                </option>
+              </select>
+              <span class="error-message" id="eventSelectError"></span>
+            </div>
+
+            <!-- Ticket Count -->
+            <div class="form-group">
+              <label for="ticketCount">Number of Tickets *</label>
+              <input
+                type="number"
+                id="ticketCount"
+                name="ticketCount"
+                min="1"
+                max="10"
+                placeholder="Enter number of tickets"
+                required
+              />
+              <span class="error-message" id="ticketCountError"></span>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="submit-btn">Complete Booking</button>
+            <div class="success-message" id="successMessage"></div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Toggle Event Details Button -->
+      <section class="toggle-section">
+        <button id="toggleDetailsBtn" class="toggle-btn">
+          Show Event Details
+        </button>
+        <div id="eventDetailsPanel" class="event-details-panel">
+          <h3>Event Details</h3>
+          <div id="detailsContent">
+            <p>
+              Click on "Show Event Details" to view more information about our
+              featured events.
+            </p>
+            <ul>
+              <li><strong>Event Name:</strong> The actual name of the event</li>
+              <li><strong>Date & Time:</strong> When the event takes place</li>
+              <li><strong>Venue:</strong> Location of the event</li>
+              <li><strong>Price:</strong> Cost per ticket</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+      <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-section footer-about">
+          <h3>EventBook</h3>
+          <p>
+            Your trusted platform for discovering and booking the most exciting
+            events in your city.
+          </p>
+          <p class="copyright">&copy; 2024 EventBook. All rights reserved.</p>
+        </div>
+
+        <!-- Quick Links Section -->
+        <div class="footer-section footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#booking">Book Tickets</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Information Section -->
+        <div class="footer-section footer-contact">
+          <h4>Contact Us</h4>
+          <ul>
+            <li>📞 <strong>Phone:</strong> +1 (555) 123-4567</li>
+            <li>
+              📧 <strong>Email:</strong>
+              <a href="mailto:support@eventbook.com">support@eventbook.com</a>
+            </li>
+            <li>🕐 <strong>Hours:</strong> Mon - Fri, 9AM - 6PM</li>
+            <li>
+              📍 <strong>Address:</strong> 123 Event Street, City, State 12345
+            </li>
+          </ul>
+        </div>
+
+        <!-- Support Section -->
+        <div class="footer-section footer-support">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#terms">Terms of Service</a></li>
+            <li><a href="#help">Help Center</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>Made with ❤️ for event enthusiasts worldwide | EventBook © 2026</p>
+      </div>
+    </footer>
+
+    <!-- JavaScript for Interactivity -->
+    <script src="script.js"></script>
+  </body>
+</html>
